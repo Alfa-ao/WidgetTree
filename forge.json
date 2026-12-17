@@ -1,4 +1,5 @@
 {
+    "version": "v2",
     "name": "WidgetTree",
     "type": "Library",
     "execute": {
@@ -6,7 +7,7 @@
             "WidgetTreeLib.lua"
         ]
     },
-    "files": {
+    "ScriptFileRefs": {
         "WidgetTreeLib.lua": 20
     }
 }
